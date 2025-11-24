@@ -1,0 +1,101 @@
+{
+  "admin": {
+    "password": "admin123",
+    "nickname": "管理员",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "欢迎来到聊天室！",
+    "motto": "让沟通更简单"
+  },
+  "222": {
+    "password": "222",
+    "nickname": "222",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  },
+  "333": {
+    "password": "333",
+    "nickname": "333",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  },
+  "444": {
+    "password": "444",
+    "nickname": "444",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  },
+  "555": {
+    "password": "555",
+    "nickname": "555",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  },
+  "9": {
+    "password": "9",
+    "nickname": "9",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  },
+  "8": {
+    "password": "8",
+    "nickname": "8",
+    "avatar": "",
+    "background": "",
+    "status": "offline",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  },
+  "o": {
+    "password": "o",
+    "nickname": "o",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  },
+  "i": {
+    "password": "i",
+    "nickname": "i",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  },
+  "y": {
+    "password": "y",
+    "nickname": "y",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  },
+  "t": {
+    "password": "t",
+    "nickname": "t",
+    "avatar": "",
+    "background": "",
+    "status": "online",
+    "signature": "这个人很懒，什么都没写~",
+    "motto": ""
+  }
+}

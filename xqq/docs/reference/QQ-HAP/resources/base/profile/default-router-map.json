@@ -1,0 +1,1 @@
+{"routerMap":[{"buildFunction":"BrowserPageBuilder","data":{"description":"this is BrowserPage"},"name":"BrowserPage","moduleName":"entry","bundleName":"com.tencent.mqq","pageSourceFile":"src/main/ets/webviewkit/pages/BrowserPage.ets","ohmurl":"@bundle:com.tencent.mqq/entry@webview_kit/ets/webviewkit/pages/BrowserPage"}]}

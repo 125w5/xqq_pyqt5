@@ -1,0 +1,59 @@
+{
+	"summary": {
+		"app": {
+			"bundleName": "com.tencent.mqq",
+			"bundleType": "app",
+			"version": {
+				"code": 1014,
+				"name": "9.1.5"
+			}
+		},
+		"modules": [
+			{
+				"mainAbility": "EntryAbility",
+				"deviceType": [
+					"phone",
+					"tablet"
+				],
+				"abilities": [
+					{
+						"name": "EntryAbility",
+						"label": "$string:EntryAbility_label"
+					},
+					{
+						"name": "AppPayAbility",
+						"label": "$string:AppPayAbility_label"
+					}
+				],
+				"extensionAbilities": [
+					{
+						"name": "BackupExtensionAbility",
+						"forms": []
+					}
+				],
+				"distro": {
+					"moduleType": "entry",
+					"installationFree": false,
+					"deliveryWithInstall": true,
+					"moduleName": "entry"
+				},
+				"apiVersion": {
+					"compatible": 12,
+					"releaseType": "Release",
+					"target": 12
+				}
+			}
+		]
+	},
+	"packages": [
+		{
+			"deviceType": [
+				"phone",
+				"tablet"
+			],
+			"moduleType": "entry",
+			"deliveryWithInstall": true,
+			"name": "entry-default"
+		}
+	]
+}
